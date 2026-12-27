@@ -1,5 +1,5 @@
 context:
-  version: "0.11"
+  version: "1.0"
 
 package:
   name: ccache-storage-http-cpp
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/ccache/ccache-storage-http-cpp/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: bb0a8824f54cd93793fd92eaa01f6f99b4d1167dbf40d0ffc488d17c1d91ca2c
+  sha256: b1ae36192ed4ac554730767ad65ccaca8378e5bcfd253227c623064f72b44d11
 
 build:
   number: 0
